@@ -1,2 +1,10 @@
 # Shard-Client
-New Minecraft client made by 2 passionate players for more information and the downloads visit our website:  https://shard-client.lovable.app/  Thanks!
+Made by two passionate Minecraft players:
+SimplyMixie (me) and Zyrexx_x
+
+To install, download the .jar
+use a modloader,
+Fabric for NewGen
+Forge for Legacy
+
+Enjoy!
